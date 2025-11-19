@@ -1,0 +1,88 @@
+# Python byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments (pipenv/project local venv)
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+
+# Pipenv files (keep Pipfile, usually keep Pipfile.lock - do NOT ignore unless you want to)
+# Pipfile.lock
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test / lint / type-check caches
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.pyre/
+
+# Playwright artifacts
+.playwright/
+.playwright-report/
+.ms-playwright/
+# local cache (Playwright downloads browsers into user cache; if you mirror them into repo)
+.cache/ms-playwright/
+.cache/playwright/
+
+# Logs, temp, pid
+*.log
+logs/
+*.pid
+tmp/
+temp/
+cache/
+
+# Crawled data / outputs (ignore raw collected data, DBs, large outputs)
+data/
+raw_data/
+outputs/
+results/
+exports/
+*.csv
+*.jsonl
+*.ndjson
+*.json  # remove if you keep config JSON files in repo
+*.sqlite
+*.sqlite3
+*.db
+
+# Secrets / credentials / env
+.env
+.env.* 
+.secrets/
+credentials.json
+secret_keys/
+aws_credentials
+*.pem
+*.key
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+*.iml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Misc
+coverage.xml
+report.xml
+yarn-error.log
+npm-debug.log

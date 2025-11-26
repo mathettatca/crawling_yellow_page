@@ -85,4 +85,4 @@ desktop.ini
 coverage.xml
 report.xml
 yarn-error.log
-npm-debug.log
+npm-debug.log!/data/links
